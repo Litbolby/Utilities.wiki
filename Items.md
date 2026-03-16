@@ -17,7 +17,7 @@
 
 # Artifact of Sacrifice
 - Sacrificing your XP or Slot or HP
-- Currently the only way to enter Elysium Dimension
+- Currently the only way to enter the [Elysium Dimension]()
 
 # Ender Compass
 - Saves the location of a lodestone when right clicking
