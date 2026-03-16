@@ -1,5 +1,6 @@
 - [Main Page](https://github.com/Litbolby/Utilities/wiki)
 - [Entities](https://github.com/Litbolby/Utilities/wiki/Entities)
+- [Blocks](https://github.com/Litbolby/Utilities/wiki/Blocks)
 - [Items](https://github.com/Litbolby/Utilities/wiki/Items)
 - [Recipes](https://github.com/Litbolby/Utilities/wiki/Recipes)
 - [Worldgen](https://github.com/Litbolby/Utilities/wiki/World-Generation)
