@@ -1,5 +1,6 @@
 # Where to find this entity?
 ![You can only summon this entity by building the infamous shrine](https://github.com/user-attachments/assets/f3569e2a-1bdf-4e90-9952-a072a8d1df24)
+
 You need to throw a crying obsidian instead of lighting the netherrack on fire
 
 # How do I make it despawn?
