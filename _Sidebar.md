@@ -1,0 +1,5 @@
+- [Main Page](https://github.com/Litbolb/Utilities/wiki)
+- [Entities](https://github.com/Litbolb/Utilities/wiki/Entities)
+- [Items](https://github.com/Litbolb/Utilities/wiki/Items)
+- [Recipes](https://github.com/Litbolb/Utilities/wiki/Recipes)
+- [Worldgen](https://github.com/Litbolb/Utilities/wiki/World-Generation)
