@@ -31,3 +31,6 @@ Soul Campfire (Lit)
 Lava
 
 Lava Cauldron
+
+- Daylight (Takes a whole day to finish, 20 minutes)
+- Daylight in High Temperature Biomes (Takes half a day to finish, 10 minutes)
