@@ -37,3 +37,11 @@
 - Crimson Forest
 - Warped Forest
 - Soul Sand Valley
+
+## Cheese making
+- You'll have to put salt/fine salt in the milk cauldron then wait 90 seconds for it to turn into CHEESE!
+
+## Potion Mixing
+- You'll need to pour 2 different potions (whether it's longer or normal or strong)
+- E
+- When mixing is done, then you'll need to store the 2 mixed potions into a big glass bottle (the 2 potions will have a little less effect time)
