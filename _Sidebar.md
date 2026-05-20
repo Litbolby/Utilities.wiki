@@ -4,4 +4,4 @@
 - [Items](https://github.com/Litbolby/Features_And_Tweaks/wiki/Items)
 - [Recipes](https://github.com/Litbolby/Features_And_Tweaks/wiki/Recipes)
 - [Worldgen](https://github.com/Litbolby/Features_And_Tweaks/wiki/World-Generation)
-- [Custom Features](https://github.com/Litbolby/Features_And_Tweaks/wiki/Custom_Features)
+- [Custom Features](https://github.com/Litbolby/Features_And_Tweaks/wiki/Custom-Features)
