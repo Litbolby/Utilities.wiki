@@ -6,7 +6,7 @@ This datapack is intended to be discovered the more you play with it, but Some F
 Check the Sidebar for all the information you need (World Generation, Entities, Items, Custom Features etc.)
 
 # The Wiki
-Wiki is Up-to Date to the Datapack Version v0.0.661a
+_**Wiki is still in works..**_
 
 # Download Links
 [Modrinth Download](https://modrinth.com/datapack/features_and_tweaks)
